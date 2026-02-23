@@ -1,0 +1,81 @@
+:root {
+  font-family: "Cinzel", "Georgia", serif;
+  line-height: 1.6;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: #ffffff; /* Changed to pure white */
+  background: linear-gradient(135deg, #0f0c29, #1a1a40, #2b1055);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Royal Links */
+a {
+  font-weight: 600;
+  color: gold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #ffd700;
+  text-shadow: 0 0 8px rgba(255, 215, 0, 0.7);
+}
+
+/* Royal Body Layout */
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  justify-content: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1a1a40, #0f0c29);
+  color: #ffffff; /* Ensures all text including count is white */
+}
+
+/* Elegant Heading */
+h1 {
+  font-size: 3.2em;
+  line-height: 1.2;
+  letter-spacing: 2px;
+  color: gold;
+  text-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+}
+
+/* Royal Button */
+button {
+  border-radius: 30px;
+  border: 2px solid gold;
+  padding: 0.7em 1.5em;
+  font-size: 1em;
+  font-weight: 600;
+  font-family: inherit;
+  background: linear-gradient(145deg, #1a1a40, #2b1055);
+  color: #ffffff; /* ✅ Count text now white */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+}
+
+button:hover {
+  background: gold;
+  color: #1a1a40;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.7);
+  transform: translateY(-3px);
+}
+
+button:focus,
+button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.5);
+}
+
+/* Force any count text to white (extra safety) */
+.count {
+  color: #ffffff;
+}
